@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жанар Темирханова - Электронды портфолио</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --deep-blue: #001f3f;
+            --gold: #d4af37;
+            --gold-light: #f4e0a1;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: var(--deep-blue);
+            scroll-behavior: smooth;
+        }
+        
+        /* Басты беттегі фон - Сіздің гүлмен түскен фотоңыз */
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 31, 63, 0.65), rgba(0, 31, 63, 0.65)), 
+                        url('https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-09%20at%2019.50.31.jpeg-cf487322-97c9-4580-9a49-9398354a8f2f');
+            background-size: cover;
+            background-position: center 20%;
+            background-attachment: fixed;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gold);
+            margin: 15px auto;
+        }
+
+        .parliament-card {
+            background: white;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .parliament-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+        }
+        .parliament-img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .profile-img-container {
+            position: relative;
+            padding: 10px;
+            border: 2px solid var(--gold);
+            border-radius: 1.5rem;
+            background: white;
+        }
+        
+        .gallery-item {
+            height: 450px;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            border: 4px solid white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gold-glow {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gold/20">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-deep-blue border-l-4 border-gold pl-3 uppercase tracking-tighter">Ж. Темирханова</div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-deep-blue">
+                <a href="#home" class="hover:text-gold transition">Басты бет</a>
+                <a href="#about" class="hover:text-gold transition">Өзім туралы</a>
+                <a href="#parliament" class="hover:text-gold transition">Парламент</a>
+                <a href="#gallery" class="hover:text-gold transition">Галерея</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Басты бет (Мәтін фотоның үстінде) -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center justify-center text-center text-white pt-20">
+        <div class="container mx-auto px-6">
+            <div class="mb-8 inline-block p-4 border border-gold rounded-full bg-deep-blue/50 backdrop-blur-sm">
+                <i class="fas fa-award text-gold text-3xl"></i>
+            </div>
+            <h1 class="text-5xl md:text-8xl font-bold mb-6 gold-glow leading-tight">Темирханова Жанар<br>Эльбиханқызы</h1>
+            <p class="text-xl md:text-2xl text-gold-light mb-12 italic font-light tracking-wide max-w-3xl mx-auto">
+                Аға тәлімгер • М. Әбдіхалықов атындағы мектеп-гимназиясы
+            </p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#about" class="bg-gold hover:bg-gold-light text-deep-blue px-12 py-4 rounded-full font-bold transition-all shadow-xl scale-105">Мен туралы</a>
+                <a href="#parliament" class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/30 px-12 py-4 rounded-full font-bold transition-all">Парламент мүшелері</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Өзім туралы -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title text-deep-blue uppercase tracking-widest">Өзім туралы</h2>
+            <div class="flex flex-col md:flex-row items-center gap-16 max-w-6xl mx-auto">
+                <div class="md:w-5/12">
+                    <div class="profile-img-container shadow-2xl">
+                        <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-09%20at%2019.50.31.jpeg-cf487322-97c9-4580-9a49-9398354a8f2f" alt="Жанар Темирханова" class="rounded-xl w-full">
+                    </div>
+                </div>
+                <div class="md:w-7/12 space-y-8">
+                    <div class="bg-gray-50 p-12 rounded-[3rem] border-l-8 border-gold shadow-sm">
+                        <h3 class="text-3xl font-bold text-deep-blue mb-6">Қош келдіңіз!</h3>
+                        <p class="text-xl leading-relaxed text-gray-700">
+                            Мен – Маңғыстау облысы, Түпқараған ауданының тумасымын. Көп жылдан бері М. Әбдіхалықов атындағы мектеп-гимназиясында аға тәлімгер болып қызмет атқарып келемін. Оқушылардың тәрбиесі мен мектеп өмірінің қызықты өтуі – менің негізгі бағытым.
+                        </p>
+                        <div class="mt-10 p-10 bg-deep-blue text-white rounded-3xl italic border-b-4 border-gold relative">
+                            <i class="fas fa-quote-left text-gold text-3xl mb-4 block opacity-50"></i>
+                            <p class="text-xl">"Біздің мақсатымыз – тек білімді емес, сонымен қатар елін сүйетін, адал әрі көшбасшылық қасиеті бар жас ұрпақты қалыптастыру."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Парламент (Фотосуреттер) -->
+    <section id="parliament" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-20 section-title text-deep-blue uppercase tracking-widest">Мектеп Парламенті</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                
+                <!-- Президент -->
+                <div class="parliament-card">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20.jpeg-5eb56641-1143-480a-9240-613cb0dcf43c" alt="Кукен Саяжан" class="parliament-img">
+                    <div class="p-8 text-center bg-white">
+                        <span class="text-gold text-sm font-bold uppercase tracking-widest block mb-2">Мектеп Президенті</span>
+                        <h4 class="font-bold text-2xl text-deep-blue">Кукен Саяжан</h4>
+                    </div>
+                </div>
+
+                <!-- Құқық және тәртіп -->
+                <div class="parliament-card">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20 (1).jpeg-b8ae0568-210a-4e48-b6dc-706b05343259" alt="Қалбай Нұрхат" class="parliament-img">
+                    <div class="p-8 text-center bg-white">
+                        <span class="text-gold text-sm font-bold uppercase tracking-widest block mb-2">Құқық және тәртіп министрі</span>
+                        <h4 class="font-bold text-2xl text-deep-blue">Қалбай Нұрхат</h4>
+                    </div>
+                </div>
+
+                <!-- Спорт және СӨС -->
+                <div class="parliament-card">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20 (4).jpeg-d06bcacd-3c77-4a3f-a305-fba054bda515" alt="Қонайұлы Дастан" class="parliament-img">
+                    <div class="p-8 text-center bg-white">
+                        <span class="text-gold text-sm font-bold uppercase tracking-widest block mb-2">Спорт және СӨС министрі</span>
+                        <h4 class="font-bold text-2xl text-deep-blue">Қонайұлы Дастан</h4>
+                    </div>
+                </div>
+
+                <!-- Экология -->
+                <div class="parliament-card">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.21.jpeg-4dacd169-c725-4a58-af29-d4ec3b8759d5" alt="Шабайқызы Гүлзада" class="parliament-img">
+                    <div class="p-8 text-center bg-white">
+                        <span class="text-gold text-sm font-bold uppercase tracking-widest block mb-2">Экология министрі</span>
+                        <h4 class="font-bold text-2xl text-deep-blue">Шабайқызы Гүлзада</h4>
+                    </div>
+                </div>
+
+                <!-- Мәдениет және оқушылармен жұмыс -->
+                <div class="parliament-card lg:col-span-1">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20 (2).jpeg-5126c118-ba62-46f4-b70e-7cac05a7a58a" alt="Парламент белсенділері" class="parliament-img">
+                    <div class="p-8 text-center bg-white">
+                        <span class="text-gold text-sm font-bold uppercase tracking-widest block mb-2">Мәдениет белсенділері</span>
+                        <h4 class="font-bold text-2xl text-deep-blue">Белсенді мүшелер</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Галерея (Жұмыс сәттері) -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title text-deep-blue uppercase tracking-widest">Жұмыс сәттері</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                <div class="gallery-item group relative overflow-hidden">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20 (3).jpeg-55fb57e7-a21b-4f18-a1c1-67964f17f508" alt="Оқушылармен жұмыс" class="transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-deep-blue/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <span class="text-white text-2xl font-bold border-b-2 border-gold pb-2">Оқушылармен кездесу</span>
+                    </div>
+                </div>
+                <div class="gallery-item group relative overflow-hidden">
+                    <img src="https://api.v0.ai/artifacts/uploaded/WhatsApp%20Image%202026-03-08%20at%2021.58.20 (2).jpeg-5126c118-ba62-46f4-b70e-7cac05a7a58a" alt="Іс-шара сәті" class="transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-deep-blue/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                        <span class="text-white text-2xl font-bold border-b-2 border-gold pb-2">Мәдени іс-шара</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="py-20 bg-deep-blue text-white text-center border-t-8 border-gold">
+        <div class="container mx-auto px-6">
+            <div class="mb-10">
+                <h3 class="text-2xl font-bold text-gold mb-6 italic uppercase tracking-widest">Адал адам • Адал еңбек • Адал табыс</h3>
+                <div class="flex justify-center space-x-8">
+                    <a href="#" class="text-3xl text-gold-light hover:text-white transition transform hover:scale-125"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-3xl text-gold-light hover:text-white transition transform hover:scale-125"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-3xl text-gold-light hover:text-white transition transform hover:scale-125"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="text-sm opacity-60 max-w-md mx-auto leading-relaxed">
+                Маңғыстау облысы, Түпқараған ауданы, Ақшұқыр ауылы<br>
+                М. Әбдіхалықов атындағы мектеп-гимназиясы
+            </div>
+            <div class="mt-12 pt-8 border-t border-white/10 text-xs opacity-30 uppercase tracking-[0.3em]">
+                &copy; 2024 Темирханова Жанар. Электронды портфолио.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Тегіс айналдыру
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
